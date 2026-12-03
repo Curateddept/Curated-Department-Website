@@ -11,7 +11,7 @@ const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)))
 const config = JSON.parse(readFileSync(path.join(root, 'lib/shop/shopify.json'), 'utf8'))
 const out = path.join(root, 'lib/shop/catalog.json')
 
-const CATEGORY = { 'Crew Kits': 'kits', 'Holiday Gifts': 'gifts', 'Single Items': 'single', 'Winter Kits': 'winter', Packs: 'packs' }
+const CATEGORY = { 'Crew Kits': 'kits', 'Holiday Gifts': 'gifts', 'Single Items': 'single', 'Winter Kits': 'winter', Packs: 'packs', 'Website Packages': 'web' }
 
 const QUERY = `query($after: String) {
   products(first: 100, after: $after, sortKey: TITLE) {

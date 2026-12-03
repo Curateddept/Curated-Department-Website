@@ -1,6 +1,6 @@
 import raw from './catalog.json'
 
-export type Category = 'kits' | 'winter' | 'gifts' | 'single' | 'packs'
+export type Category = 'kits' | 'winter' | 'gifts' | 'single' | 'packs' | 'web'
 
 export type Option = { name: string; values: string[] }
 /** `id` is the Shopify ProductVariant GID used at checkout. */
@@ -211,12 +211,18 @@ const KIT_CARDS: Record<string, string> = {
   'hoodie-kit': '/shop/kits/hoodie-kit.webp',
 }
 
-export const products: Product[] = (raw as Product[]).map((p) => ({
+const all: Product[] = (raw as Product[]).map((p) => ({
   ...p,
   images: KIT_CARDS[p.handle] ? [{ url: KIT_CARDS[p.handle], w: 1254, h: 1254 }, ...p.images] : p.images,
   // Most products carry no brand tag; read it off the front of the title instead.
   brand: p.brand || BRANDS.filter((b) => p.title.startsWith(b)).sort((a, b) => b.length - a.length)[0] || '',
 }))
+
+/** Website packages (Shopify product type "Website Packages") — sold on /websites, never in the apparel shop. */
+export const webPackages = all.filter((p) => p.category === 'web')
+
+/** Apparel catalog. */
+export const products = all.filter((p) => p.category !== 'web')
 
 export function brandMatches(p: Product, brand: string) {
   const b = brand.toLowerCase()

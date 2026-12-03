@@ -12,6 +12,7 @@ type NavLink = {
 }
 
 const services: { label: string; href: string }[] = [
+  { label: 'Website Design — from $599', href: '/websites' },
   { label: 'Digital Growth & Brand Management', href: '/services/digital-growth' },
   { label: 'Merchandise Production & Fulfillment', href: '/services/merchandise-production' },
   { label: 'Print & Promotional Production', href: '/services/print-production' },

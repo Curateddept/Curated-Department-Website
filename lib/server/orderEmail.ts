@@ -163,7 +163,7 @@ function confirmationEmail(id: string, customer: Customer, items: Item[], subtot
   </div>`
 }
 
-async function sendResend(payload: Record<string, unknown>) {
+export async function sendResend(payload: Record<string, unknown>) {
   const res = await fetch('https://api.resend.com/emails', {
     method: 'POST',
     headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
