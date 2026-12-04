@@ -262,7 +262,7 @@ export default function WebsitesPage({ payable }: { payable: Record<string, bool
               <a href="#packages" className={btnGhost}>See all packages</a>
             </div>
             <div className="flex flex-wrap gap-x-8 gap-y-3 mt-10 font-sans text-[13px] text-cream/60">
-              <span><b className="text-cream">13+</b> sites launched</span>
+              <span><b className="text-cream">{WORK.length}+</b> sites launched</span>
               <span><b className="text-cream">1–2 weeks</b> from kickoff to live</span>
               <span><b className="text-cream">You own</b> the site</span>
             </div>

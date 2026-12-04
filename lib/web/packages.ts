@@ -111,7 +111,6 @@ export const COMPARE: { label: string; values: (string | boolean)[] }[] = [
 ]
 
 export const WORK = [
-  { name: 'HATTRK', kind: 'Shopify · Apparel brand', url: 'https://hattrk.com', img: 'hattrk' },
   { name: 'NO FEAR Motocross', kind: 'Shopify · Moto gear', url: 'https://www.nofearmotocross.com', img: 'nofear' },
   { name: 'Brenthel Trophy Truck School', kind: 'Bookings · Shopify checkout', url: 'https://brenthel-tts-test.netlify.app', img: 'brenthel-tts' },
   { name: 'Jam Up Motorsports', kind: 'Shopify · Powersports dealer', url: 'https://jamup-motorsports.netlify.app', img: 'jamup' },
