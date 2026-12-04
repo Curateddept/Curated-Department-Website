@@ -38,7 +38,7 @@ const navLinks: NavLink[] = [
   { label: 'About', href: '/about' },
   { label: 'Services', href: '/services', children: services, allLabel: 'View All Services' },
   { label: 'Work', href: '/work' },
-  { label: 'Apparel', href: '/apparel', children: apparel, allLabel: 'Shop Team Gear' },
+  // { label: 'Apparel', href: '/apparel', children: apparel, allLabel: 'Shop Team Gear' },  // hidden — pages still live by URL
   // { label: 'Clients', href: '/clients' },  // hidden — revisit when ready
   { label: 'Our Lanes', href: '/our-lanes' },
   // { label: 'Blog', href: '/blog' },   // hidden — revisit when ready
