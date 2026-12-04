@@ -7,7 +7,7 @@ import { shopifyVariant } from '@/lib/web/shopify'
 export const metadata = {
   title: 'Website Design — Live in 7 Days, from $599 | Curated Department',
   description: 'Shopify stores and info sites for brands, local businesses and creators. Starter websites from $599 + tax, live in 7 business days. You own the site.',
-  openGraph: { images: ['/websites/work/hattrk.jpg'] },
+  openGraph: { images: ['/websites/work/nofear.jpg'] },
 }
 
 export default function Page() {

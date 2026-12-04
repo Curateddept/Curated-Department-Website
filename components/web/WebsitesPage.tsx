@@ -240,7 +240,8 @@ export default function WebsitesPage({ payable }: { payable: Record<string, bool
     document.getElementById('start')?.scrollIntoView({ behavior: 'smooth' })
   }
   const starter = PACKAGES[0]
-  const [w1, w2, w3] = WORK
+  // Hero collage, front to back.
+  const [w1, w2, w3] = ['nofear', 'jamup', 'brenthel-tts'].map((img) => WORK.find((w) => w.img === img)!)
 
   return (
     <main className="bg-[#0a0908] pt-16 overflow-hidden">
